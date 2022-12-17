@@ -17,7 +17,7 @@ Vervolgens heb ik in mijn CSS even de aanpassingen voor de kleuren toegevoegd. E
 
 Om de knop roze te maken heb ik in plaats van `click` , `dblclick` gebruikt.
 
-## 2 Animatie: Frontend
+## 2 - Animatie: Frontend 💗
 
 Ik heb op de eerste knop (frontend) een animatie toegepast. Als er op de knop word gedrukt dan begint de knop te schudden, het schudden stopt als je nog een keer op de knop drukt. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. 
 
