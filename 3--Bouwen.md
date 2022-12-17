@@ -2,9 +2,16 @@ Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voo
 
 # 1 - Color Changes
 
-<img width="471" alt="Screenshot 2022-12-17 at 3 23 17 PM" src="https://user-images.githubusercontent.com/106411511/208246599-c78a0d82-dc2e-40dc-8c3b-92ec3b527940.png">
+<img width="605" alt="Screenshot 2022-12-17 at 3 40 24 PM" src="https://user-images.githubusercontent.com/106411511/208247325-069e36b2-a8a5-4bfb-bd11-8fbfa15092a6.png">
+
+<img width="411" alt="Screenshot 2022-12-17 at 3 40 02 PM" src="https://user-images.githubusercontent.com/106411511/208247314-63d7138d-4f90-4d20-9026-d2a1f21193d8.png">
+
 
 Ik heb als eerste button gedeclareerd en vervolgens het juiste element geselecteerd. Ik wilde de link selecteren hiervoor dus ik heb gebruik gemaakt van `document.querySelectorAll("a");`
 
-Ook heb ik gebruik gemaakt van `forEach` zodat het op alle linkjes toepast. Hierna heb ik een event listener toegevoegd met `button.addEventListener` ik heb gekozen voor klik, omdat de interactie getriggerd moet worden als de gebruiker op het element klikt.
+Ook heb ik gebruik gemaakt van `forEach` zodat het op alle linkjes toepast. Hierna heb ik een event listener toegevoegd met `button.addEventListener` ik heb gekozen voor `click`, omdat de interactie getriggered moet worden als de gebruiker op het element klikt. 
+
+Vervolgens heb ik in mijn CSS even de aanpassingen voor de kleuren toegevoegd. En door `button.classList.add("blue")` heb ik ervoor gezorgd dat de kleur veranderd. Hierdoor word de knop blauw wanneer je erop klikt. 
+
+Om de knop roze te maken heb ik in plaats van `click` , `dblclick` gebruikt.
 
