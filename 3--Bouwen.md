@@ -6,9 +6,7 @@ Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voo
 
 Ik wilde mijn knoppen van kleur laten veranderen als je er 1 keer op klikt en ook als je er 2 keer op klikt. 
 
-<img width="500" alt="Screenshot 2022-12-17 at 3 40 24 PM" src="https://user-images.githubusercontent.com/106411511/208247325-069e36b2-a8a5-4bfb-bd11-8fbfa15092a6.png">
-
-<img width="375" alt="Screenshot 2022-12-17 at 3 40 02 PM" src="https://user-images.githubusercontent.com/106411511/208247314-63d7138d-4f90-4d20-9026-d2a1f21193d8.png">
+![colorchange](https://user-images.githubusercontent.com/106411511/208261234-ab931f50-dd25-45d5-b7b2-4bfb225ce0a3.jpg)
 
 
 Ik heb als eerste button gedeclareerd en vervolgens het juiste element geselecteerd. Ik wilde de link selecteren hiervoor dus ik heb gebruik gemaakt van `document.querySelectorAll("a");`
@@ -23,9 +21,17 @@ Om de knop roze te maken heb ik in plaats van `click` , `dblclick` gebruikt.
 
 Ik heb op de eerste knop (frontend) een animatie toegepast. Als er op de knop word gedrukt dan begint de knop te schudden, het schudden stopt als je nog een keer op de knop drukt. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. 
 
-<img width="422" alt="Screenshot 2022-12-17 at 8 07 04 PM" src="https://user-images.githubusercontent.com/106411511/208259052-958933c3-3568-4058-8cf6-6e556a1cc18c.png">
-<img width="531" alt="Screenshot 2022-12-17 at 8 06 51 PM" src="https://user-images.githubusercontent.com/106411511/208258997-01bd4a9b-3787-4623-ae2b-dd9402df6f34.png">
+![vibrate](https://user-images.githubusercontent.com/106411511/208261921-51dc0cad-043f-4e05-8c0d-fe577984e842.jpg)
 
+Ik heb als eerst een animatie gemaakt in mijn CSS. Deze animatie zorgt voor het vibrate effect van de knop. 
+
+Vervolgens heb ik met JavaScript ervoor gezorgd dat de animatie gebeurd wanneer je op frontend klikt. Ik heb als naam frontend gebruikt, zodat het voor mij duidelijk is om welke knop het gaat (Ik heb dit eigenlijk voor elke knop gedaan die aan de beurt was.) Ik heb frontend gedeclareerd met `let`. 
+
+Daarna heb ik met `document.querySelector("a:nth-of-type(1)");` ervoor gezorgd dat het de eerste `<a>` had geselecteerd. En voor mijn event heb ik `frontend.addEventListener` gebruikt met `("click")`.
+
+Ook heb ik een `frontend.addEventListener("animationend")` toegepast. Ik wist hier alleen van vanwege een voorbeeld maar ik heb nog een uitleg erover gelezen. [Uitleg: animationend](https://developer.mozilla.org/en-US/docs/Web/API/Element/animationend_event).
+
+Vervolgens heb ik mijn function een naam gegeven, ik heb gekozen voor `vibrateHandler`. Door `classList.toggle("vibrate")` in de function te zetten zorgt het ervoor dat als je op de knop drukt de CSS animatie activeert. 
 
 
 
