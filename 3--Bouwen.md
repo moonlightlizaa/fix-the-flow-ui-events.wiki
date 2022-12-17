@@ -1,6 +1,6 @@
 Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voorkennis gebruikt om sommige dingen te maken. Ik heb hieronder een kleine uitleg van hoe ik het maken van de interacties heb aangepakt.
 
-# 1 - Color Changes
+# 1 - Color Changes 🔮
 
 <img width="500" alt="Screenshot 2022-12-17 at 3 40 24 PM" src="https://user-images.githubusercontent.com/106411511/208247325-069e36b2-a8a5-4bfb-bd11-8fbfa15092a6.png">
 
