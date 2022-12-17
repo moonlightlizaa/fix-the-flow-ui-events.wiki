@@ -1,3 +1,5 @@
+# Bouwen 
+
 Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voorkennis gebruikt om sommige dingen te maken. Ik heb hieronder een kleine uitleg van hoe ik het maken van de interacties heb aangepakt.
 
 ## 1 - Color Changes 🔮
