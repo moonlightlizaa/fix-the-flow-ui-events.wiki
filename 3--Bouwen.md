@@ -2,7 +2,7 @@ Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voo
 
 # 1 - Color Changes
 
-<img width="400" alt="Screenshot 2022-12-17 at 3 40 24 PM" src="https://user-images.githubusercontent.com/106411511/208247325-069e36b2-a8a5-4bfb-bd11-8fbfa15092a6.png">
+<img width="500" alt="Screenshot 2022-12-17 at 3 40 24 PM" src="https://user-images.githubusercontent.com/106411511/208247325-069e36b2-a8a5-4bfb-bd11-8fbfa15092a6.png">
 
 <img width="300" alt="Screenshot 2022-12-17 at 3 40 02 PM" src="https://user-images.githubusercontent.com/106411511/208247314-63d7138d-4f90-4d20-9026-d2a1f21193d8.png">
 
