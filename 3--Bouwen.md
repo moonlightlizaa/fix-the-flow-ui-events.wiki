@@ -69,7 +69,7 @@ Ik heb op de knop (sprint 5) een animatie toegevoegd. ls er op de knop word gedr
 
 Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor.
 
-## 7 Animatie: Fix
+## 7 - Animatie: Fix
 
 Ik heb op de knop (fix) een animatie toegevoegd. ls er op de knop word gedrukt veranderen de kleuren steeds, dit stopt ook weer als je er nog een keer op klikt.  Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
@@ -78,7 +78,7 @@ Ik heb op de knop (fix) een animatie toegevoegd. ls er op de knop word gedrukt v
 
 Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor.
 
-## 8 Reset
+## 8 - Reset
 
 Ik wilde wel dat je alles in een keer terug kon krijgen naar de normale staat. Dus heb ik een reset toegevoegd die je activeert als je op de spatiebalk drukt
 
