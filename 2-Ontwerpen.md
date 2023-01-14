@@ -2,7 +2,7 @@
 
 Ik heb als eerst korte snelle schetsen gemaakt van wat ik wil dat er gaat gebeuren. Deze schetsen heb ik gemaakt op Freeform (een nieuwe app van Apple waar je schetsen op kan maken). Ik ben voor mijn schetsen niet te diep in gegaan op de details. 
 
-## 1 - Animaties
+## 1 - Animaties 🌷
 
 <img width="744" alt="Screenshot 2023-01-14 at 11 51 40 PM" src="https://user-images.githubusercontent.com/106411511/212500554-915d1ff9-8598-479b-b364-31f945e0d283.png">
 <img width="681" alt="Screenshot 2023-01-14 at 11 51 54 PM" src="https://user-images.githubusercontent.com/106411511/212500580-708363ab-6b55-499e-b3d8-f4ca61d80444.png">
@@ -16,3 +16,8 @@ Ik heb ervoor gekozen om de knoppen van kleur te laten veranderen als je op ze k
 
 
 <img width="880" alt="Screenshot 2023-01-14 at 11 51 05 PM" src="https://user-images.githubusercontent.com/106411511/212500539-e837f378-2dba-4d8b-918b-dba83a77c151.png">
+
+## 3 - Reset
+
+Ik wou ook dat na het klikken en activeren van animaties en kleuren, dat je terug kon gaan naar hoe de pagina was. 
+<img width="536" alt="Screenshot 2023-01-14 at 11 56 11 PM" src="https://user-images.githubusercontent.com/106411511/212500685-696f3c67-2d61-4b41-9e26-623e7db58869.png">
