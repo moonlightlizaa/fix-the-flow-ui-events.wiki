@@ -36,20 +36,45 @@ Vervolgens heb ik mijn function een naam gegeven, ik heb gekozen voor `vibrateHa
 ## 3 - Animatie: Design
 Ik heb op de knop (design) een animatie toegevoegd. Als er op de knop word gedrukt maakt het een soort jelly beweging. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
+![c0de](https://user-images.githubusercontent.com/106411511/212501252-1b91ce15-9073-4e04-b25a-0869919705cd.png)
+
+Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor.
+
+
 ## 4 - Animatie: &
 Ik heb op de knop (&) een animatie toegevoegd. Als er op de knop word gedrukt dan maakt de knop een flip naar boven. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
+
+![c0de2](https://user-images.githubusercontent.com/106411511/212501286-2f2afa4d-ba77-483d-a780-e9bcd15123b1.png)
+
+Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor. 
 
 ## 5 - Animatie: Development
 Ik heb op de knop (development) een animatie toegevoegd. Als er op de knop word gedrukt dan blijft het bewegen als een soort hartslag. Als je er nog een keer op klikt dan stopt het. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
+![2](https://user-images.githubusercontent.com/106411511/212501537-73a6b51b-5377-4a70-afe0-f864e3a8963c.png)
+
+
+Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor.
+
 ## 6 - Animatie: Sprint 5
 Ik heb op de knop (sprint 5) een animatie toegevoegd. ls er op de knop word gedrukt dan veranderd de opacity van de knop heel even. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
+
+![3](https://user-images.githubusercontent.com/106411511/212501539-ebeeac18-3ac0-49d0-aecf-c40ea54b5831.png)
+
+Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor.
 
 ## 7 Animatie: Fix
 
 Ik heb op de knop (fix) een animatie toegevoegd. ls er op de knop word gedrukt veranderen de kleuren steeds, dit stopt ook weer als je er nog een keer op klikt.  Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
+![4](https://user-images.githubusercontent.com/106411511/212501624-a2ecce12-e435-4cd9-bd3b-0b4368ce35ae.png)
+
+
+Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animatie. Alleen heb ik de namen van de variabelen veranderd en een andere animatie gemaakt ervoor.
+
 ## 8 Reset
 
 Ik wilde wel dat je alles in een keer terug kon krijgen naar de normale staat. Dus heb ik een reset toegevoegd die je activeert als je op de spatiebalk drukt
+
+
 
