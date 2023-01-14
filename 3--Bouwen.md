@@ -2,7 +2,7 @@
 
 Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voorkennis gebruikt om sommige dingen te maken. Ik heb hieronder een kleine uitleg van hoe ik het maken van de interacties heb aangepakt.
 
-## 1 - Color Changes 🔮
+## 1 - Kleuren veranderen: Roze en Blauw 🔮
 
 Ik wilde mijn knoppen van kleur laten veranderen als je er 1 keer op klikt en ook als je er 2 keer op klikt. 
 
@@ -33,5 +33,15 @@ Ook heb ik een `frontend.addEventListener("animationend")` toegepast. Ik wist hi
 
 Vervolgens heb ik mijn function een naam gegeven, ik heb gekozen voor `vibrateHandler`. Door `classList.toggle("vibrate")` in de function te zetten zorgt het ervoor dat als je op de knop drukt de CSS animatie activeert. 
 
+## 3 - Animatie: Design
 
+## 4 - Animatie: &
+
+## 5 - Animatie: Development
+
+## 6 - Animatie: Sprint 5
+
+## 7 Animatie: Fix
+
+## 8 Reset
 
