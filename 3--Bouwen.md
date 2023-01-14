@@ -76,5 +76,7 @@ Ik heb eigenlijk de zelfde stappen uitgevoerd als de eerste knop met een animati
 
 Ik wilde wel dat je alles in een keer terug kon krijgen naar de normale staat. Dus heb ik een reset toegevoegd die je activeert als je op de spatiebalk drukt
 
+![reset](https://user-images.githubusercontent.com/106411511/212501687-1581421b-b438-4622-b814-16e07b3170c9.png)
 
+Ik heb hiervoor even opgezocht hoe je een pagina kan laten refreshen met javascript, omdat het andere manieren die ik had geprobeerd steeds niet werkte. 
 
