@@ -4,6 +4,8 @@ Ik heb als eerst korte snelle schetsen gemaakt van wat ik wil dat er gaat gebeur
 
 ## 1 - Animaties 🌷
 
+Ik heb voor sommige knoppen een animatie erbij gezet. Ik heb hier een snelle schets van hoe het zou werken
+
 <img width="744" alt="Screenshot 2023-01-14 at 11 51 40 PM" src="https://user-images.githubusercontent.com/106411511/212500554-915d1ff9-8598-479b-b364-31f945e0d283.png">
 <img width="681" alt="Screenshot 2023-01-14 at 11 51 54 PM" src="https://user-images.githubusercontent.com/106411511/212500580-708363ab-6b55-499e-b3d8-f4ca61d80444.png">
 <img width="800" alt="Screenshot 2023-01-14 at 11 52 04 PM" src="https://user-images.githubusercontent.com/106411511/212500587-1557c8f9-fe51-4a9f-b58a-ac815b3dd285.png">
