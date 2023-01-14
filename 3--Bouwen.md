@@ -19,7 +19,7 @@ Om de knop roze te maken heb ik in plaats van `click` , `dblclick` gebruikt.
 
 ## 2 - Animatie: Frontend 💗
 
-Ik heb op de eerste knop (frontend) een animatie toegepast. Als er op de knop word gedrukt dan begint de knop te schudden, het schudden stopt als je nog een keer op de knop drukt. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. 
+Ik heb op de eerste knop (frontend) een animatie toegepast. Als er op de knop word gedrukt dan begint de knop te schudden, het schudden stopt als je nog een keer op de knop drukt. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
 ![vibrate](https://user-images.githubusercontent.com/106411511/208261921-51dc0cad-043f-4e05-8c0d-fe577984e842.jpg)
 
@@ -34,14 +34,22 @@ Ook heb ik een `frontend.addEventListener("animationend")` toegepast. Ik wist hi
 Vervolgens heb ik mijn function een naam gegeven, ik heb gekozen voor `vibrateHandler`. Door `classList.toggle("vibrate")` in de function te zetten zorgt het ervoor dat als je op de knop drukt de CSS animatie activeert. 
 
 ## 3 - Animatie: Design
+Ik heb op de knop (design) een animatie toegevoegd. Als er op de knop word gedrukt maakt het een soort jelly beweging. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
 ## 4 - Animatie: &
+Ik heb op de knop (&) een animatie toegevoegd. Als er op de knop word gedrukt dan maakt de knop een flip naar boven. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
 ## 5 - Animatie: Development
+Ik heb op de knop (development) een animatie toegevoegd. Als er op de knop word gedrukt dan blijft het bewegen als een soort hartslag. Als je er nog een keer op klikt dan stopt het. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
 ## 6 - Animatie: Sprint 5
+Ik heb op de knop (sprint 5) een animatie toegevoegd. ls er op de knop word gedrukt dan veranderd de opacity van de knop heel even. Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
 
 ## 7 Animatie: Fix
 
+Ik heb op de knop (fix) een animatie toegevoegd. ls er op de knop word gedrukt veranderen de kleuren steeds, dit stopt ook weer als je er nog een keer op klikt.  Vanwege de eerste interactie die er voor zorgt dat de knop blauw word als je erop klikt, wordt de nop ook nog eens blauw. Ook word het roze als je twee keer op de knop drukt.
+
 ## 8 Reset
+
+Ik wilde wel dat je alles in een keer terug kon krijgen naar de normale staat. Dus heb ik een reset toegevoegd die je activeert als je op de spatiebalk drukt
 
