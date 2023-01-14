@@ -2,6 +2,12 @@
 
 Ik wist al een beetje van de basis van JavaScript en heb een beetje van mijn voorkennis gebruikt om sommige dingen te maken. Ik heb hieronder een kleine uitleg van hoe ik het maken van de interacties heb aangepakt.
 
+## Uitleg
+
+<img width="787" alt="Screenshot 2023-01-15 at 12 39 31 AM" src="https://user-images.githubusercontent.com/106411511/212501794-5f6496e9-5cdd-4c08-aca2-d1af7a3b3b5a.png">
+
+Ik heb ook even een uitleg op de pagina toegevoegd, zodat je wel weet wat je kan doen 😊
+
 ## 1 - Kleuren veranderen: Roze en Blauw 🔮
 
 Ik wilde mijn knoppen van kleur laten veranderen als je er 1 keer op klikt en ook als je er 2 keer op klikt. 
