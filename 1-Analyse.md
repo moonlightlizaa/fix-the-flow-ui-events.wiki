@@ -1,6 +1,6 @@
 # Analyse
 
-Ik was als eerste begonnen met het lezen van de opdrachtbeschrijving en ik heb ook nog even de bronnen gelezen en bekeken.
+Ik was als eerste begonnen met het lezen van de opdracht beschrijving en ik heb ook nog even de onderstaande bronnen gelezen en bekeken.
 
 Video: [… if you only know one thing about JavaScript … @ CSS-Tricks](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
 <br>
